@@ -1,0 +1,3 @@
+[mcp_servers.trendys]
+url = "https://trendys.io/mcp"
+bearer_token_env_var = "TRENDYS_API_TOKEN"

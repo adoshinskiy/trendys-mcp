@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "trendys": {
+      "url": "https://trendys.io/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:TRENDYS_API_TOKEN}"
+      }
+    }
+  }
+}

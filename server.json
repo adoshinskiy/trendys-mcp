@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.adoshinskiy/trendys",
+  "title": "Trendys",
+  "description": "Тренды Reels, TikTok, Shorts и Threads, AI-разбор видео и профилей, сценарии, карусели и посты.",
+  "version": "1.0.0",
+  "websiteUrl": "https://trendys.io",
+  "repository": {
+    "url": "https://github.com/adoshinskiy/trendys-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://trendys.io/images/mcp-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trendys.io/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Личный токен из https://trendys.io/settings/mcp. Введите полное значение: Bearer trd_…",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
