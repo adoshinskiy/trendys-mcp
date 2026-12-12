@@ -17,31 +17,19 @@
 
 ## Быстрое подключение
 
-1. Создайте аккаунт на [trendys.io](https://trendys.io).
-2. Откройте [Настройки → MCP](https://trendys.io/settings/mcp), создайте личный токен и сохраните его. Он начинается с `trd_` и показывается один раз.
-3. Добавьте сервер в клиент с поддержкой удалённого MCP:
+Передайте агенту адрес или добавьте его в настройках MCP.
 
 ```text
-URL: https://trendys.io/mcp
-Transport: Streamable HTTP
-Authorization: Bearer <ваш токен>
+https://trendys.io/mcp
 ```
 
-4. Попросите ассистента: **«Покажи мой баланс и стоимость действий в Trendys»**. Проверка через `get_balance` бесплатна.
+> Подключи Trendys как удалённый MCP-сервер https://trendys.io/mcp через Streamable HTTP и OAuth. После подтверждения доступа вызови только get_balance и покажи баланс и цены.
 
-Для клиентов, которые принимают только URL, поддерживается адрес `https://trendys.io/mcp/<ваш токен>`. Такая ссылка содержит секрет: храните её только в личных настройках клиента. Если заголовки доступны, используйте `Authorization`.
+Войдите на trendys.io и подтвердите доступ. В совместимых клиентах с OAuth и динамической регистрацией не требуется создавать API-ключ. Подключение и проверка баланса бесплатны. Для клиентов, которые не добавляют серверы через чат, используйте [пошаговую инструкцию](llms-install.md).
 
-В текущей версии авторизация — личный токен. OAuth не используется. Локально устанавливать сервер, PHP, Node.js или Docker не требуется.
-
-### Выберите свой клиент
-
-- **Claude Code** — [.mcp.json](.mcp.json) с переменной окружения `TRENDYS_API_TOKEN`.
-- **Codex** — [фрагмент config.toml](examples/codex.toml) с `bearer_token_env_var`.
-- **Cursor** — [пример mcp.json](examples/cursor.json).
-- **VS Code** — [пример mcp.json](examples/vscode.json).
-- **Claude / ChatGPT** — собственный удалённый коннектор с персональным URL, если это поддерживается вашим аккаунтом.
-
-Пошаговая настройка и проверка: [llms-install.md](llms-install.md). Публичный репозиторий и запись в MCP Registry сами по себе не означают размещение в каталогах клиентов.
+- [ChatGPT, Claude и Codex](llms-install.md#где-добавить-сервер)
+- [Claude Code](.mcp.json) · [Codex CLI](examples/codex.toml) · [Cursor](examples/cursor.json) · [VS Code](examples/vscode.json)
+- [Управление подключениями и персональными токенами](https://trendys.io/settings/mcp)
 
 ## Попробуйте в чате
 

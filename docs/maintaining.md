@@ -14,7 +14,7 @@
 
 `server.json` подготовлен для имени `io.github.adoshinskiy/trendys`. Проверка JSON Schema подтверждает формат, но не регистрирует сервер.
 
-Для публикации используйте официальный [MCP Registry publisher](https://github.com/modelcontextprotocol/registry/tree/main/docs/modelcontextprotocol-io) и авторизацию владельца GitHub namespace `adoshinskiy`. Перед публикацией проверьте текущие инструкции реестра. Доступ к Trendys описан как обязательный секретный заголовок `Authorization`; клиенту нужно передать полное значение `Bearer trd_…`.
+Для публикации используйте официальный [MCP Registry publisher](https://github.com/modelcontextprotocol/registry/tree/main/docs/modelcontextprotocol-io) и авторизацию владельца GitHub namespace `adoshinskiy`. Перед публикацией проверьте текущие инструкции реестра. Основная авторизация — OAuth с DCR. В server.json достаточно публичного адреса. Обязательный статический заголовок Authorization мешает автоматическому входу.
 
 Публикация на GitHub, регистрация в MCP Registry и размещение в каталогах клиентов — отдельные действия. Факт наличия `server.json` не подтверждает последние два.
 
